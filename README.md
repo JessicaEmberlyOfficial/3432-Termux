@@ -58,9 +58,6 @@ Web Security and Tunneling:
 
 Case Development:
 (g1). ruby - A piece of software to assist in investigations.
-
-Encryption Tools:
-(h1). Stra1n - An obfuscation layer built on-top of RSA.
 ```
 
 ## Requirements
