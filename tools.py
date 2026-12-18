@@ -65,9 +65,6 @@ Social Engineering:
 \33[93mCase Development:
 (g1). ruby - A piece of software to assist in investigations.
 
-\33[93mEncryption Tools:
-(h1). Stra1n - An obfuscation layer built on-top of RSA.
-
 \33[91m(e). exit - This exits this script.
 
 \33[97mPlease make a choice: """)
@@ -254,16 +251,6 @@ if question == "f2":
 if question == "g1":
   os.system("clear")
   os.system("python " + os.getcwd() + "/Ruby/run.py")
-
-if question == "h1":
-  os.system("clear")
-  print("Please customize the (*.ini) file for Stra1n in-order to allow for Stra1n to obfuscate the RSA output.")
-  time.sleep(5)
-  os.system("clear")
-  print("The file is in " + os.getcwd() + "/Stra1n/Stra1n.ini")
-  time.sleep(5)
-  os.system("clear")
-  os.system("cd Stra1n && python run.py")
 
 if question == "e":
   os.system("clear")
