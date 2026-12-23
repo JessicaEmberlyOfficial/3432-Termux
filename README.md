@@ -5,10 +5,6 @@ An installer and launcher for **the revolution party** (old) **3432's** usage of
 
 ## NOTICE
 ```
-This project is looking for a maintainer, if you want to take over the project, please do, and fork it.
-```
-
-```
 Attack Tools:
 (a1). Ransomware - A tool to create Ransomware.                                                             (a2). powerdos - Denial-Of-Service tool.
 (a3). GoldenEye - Denial-Of-Service tool.
