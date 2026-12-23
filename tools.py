@@ -43,6 +43,7 @@ question = input("""
 (c13). webinfo - Website information gathering tool.
 (c14). leaker - Passive leak enumeration tool.
 (c15). web2ip - Website to IP tool.
+(c16). gophoner - Phone Number to Account enumeration tool.
 
 \33[91mPassword Tools:
 (d1). elpscrk - Password profiling tool inspired by the Mr. Robot series.
@@ -185,7 +186,7 @@ if question == "c14":
     os.system("clear")
     email = input("What email?: ")
     os.system("clear")
-    os.system("cd ~ && cd ~/go/bin && ./leaker email " + email)
+    os.system("cd ~/go/bin && ./leaker email " + email)
   if which == "k":
     os.system("clear")
     keyword = input("What keyword?: ")
@@ -207,6 +208,9 @@ if question == "c15":
   os.system("clear")
   ip = socket.gethostbyname(website)
   print("The website IP is: " + ip)
+if question == "c16":
+  os.system("clear")
+  os.system("cd ~/go/bin && ./gophoner interactive")
 
 if question == "d1":
   os.system("clear")
